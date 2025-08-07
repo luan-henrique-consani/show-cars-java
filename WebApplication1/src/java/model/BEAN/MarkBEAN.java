@@ -9,14 +9,14 @@ package model.BEAN;
  *
  * @author Luan
  */
-public class markBEAN {
+public class MarkBEAN {
     private int idMark;
     private String mark;
 
-    public markBEAN() {
+    public MarkBEAN() {
     }
 
-    public markBEAN(int idMark, String mark) {
+    public MarkBEAN(int idMark, String mark) {
         this.idMark = idMark;
         this.mark = mark;
     }
