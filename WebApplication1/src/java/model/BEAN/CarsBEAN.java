@@ -5,6 +5,8 @@
  */
 package model.BEAN;
 
+import java.util.Base64;
+
 /**
  *
  * @author Luan
@@ -20,6 +22,14 @@ public class CarsBEAN {
     private byte[] photo;
 
     public CarsBEAN() {
+    }
+    
+        public String getImgBase64() {
+        if (photo != null) {
+            return Base64.getEncoder().encodeToString(photo);
+        } else {
+            return "";
+        }
     }
 
     public CarsBEAN(int idCars, String nameCars, float price, String color, int fkMark, int kilometers, String plate, byte[] photo) {
