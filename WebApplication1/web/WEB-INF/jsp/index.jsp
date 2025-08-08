@@ -5,15 +5,40 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <title>Welcome to Spring Web MVC project</title>
+        <title>Teste de Form</title>
     </head>
 
     <body>
-        <p>Hello! This is the default welcome page for a Spring Web MVC project.</p>
-        <p><i>To display a different welcome page for this project, modify</i>
-            <tt>index.jsp</tt> <i>, or create your own welcome page then change
-                the redirection in</i> <tt>redirect.jsp</tt> <i>to point to the new
-                welcome page and also update the welcome-file setting in</i>
-            <tt>web.xml</tt>.</p>
+        <form action="createCars" enctype="multipart/form-data" method="post">
+            <div>
+                <label for="name_car">Nome do carro: </label>
+                <input type="text" name="name">
+            </div>
+            <div>
+                <label for="price">Preço do carro: </label>
+                <input type="number" name="price">
+            </div>
+            <div>
+                <label for="color">Cor do carro: </label>
+                <input type="text" name="color">
+            </div>
+            <div>
+                <label for="mark">Marca do carro: </label>
+                <input type="number" name="mark">
+            </div>
+            <div>
+                <label for="kilometers">Quilometragem do carro: </label>
+                <input type="number" name="kilometers">
+            </div>
+            <div>
+                <label for="plate">Placa do carro: </label> 
+                <input type="text" name="plate">               
+            </div>
+            <div>
+                <label for="photo">Fotos do carro: </label>
+                <input type="file" name="photo">
+            </div>
+            <input type="submit" value="Enviar">
+        </form>
     </body>
 </html>

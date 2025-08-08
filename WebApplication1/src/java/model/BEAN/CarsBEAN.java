@@ -24,7 +24,7 @@ public class CarsBEAN {
     public CarsBEAN() {
     }
     
-        public String getImgBase64() {
+    public String getImgBase64() {
         if (photo != null) {
             return Base64.getEncoder().encodeToString(photo);
         } else {
